@@ -1,5 +1,3 @@
 # Miss L Brown Hair Salon
 
-Client website for Miss L Brown Hair Salon. Main WhatsApp: +27 73 909 4843.
-
-The complete UltraMax 7 Pro v7.2 rebrand with client-supplied media is packaged separately for upload. Do not publish unapproved customer images or invented reviews.
+Temporary noindex browser preview with appointment form, service flip cards, mobile navigation and media-ready gallery. The complete UltraMax 7 Pro v7.2 starter rebrand with all uploaded media is supplied as a ZIP; replace this preview with the ZIP contents for the full release. Confirm consent to publish salon photos before the full release.
