@@ -1,3 +1,2 @@
 # Miss L Brown Hair Salon
-
-Temporary noindex browser preview with appointment form, service flip cards, mobile navigation and media-ready gallery. The complete UltraMax 7 Pro v7.2 starter rebrand with all uploaded media is supplied as a ZIP; replace this preview with the ZIP contents for the full release. Confirm consent to publish salon photos before the full release.
+Interim live site: shop, WhatsApp assistant, One Page navigation, address and motion. Actual media and full master template are bundled separately and still need transferring into GitHub. Orders via WhatsApp, no payment gateway.
